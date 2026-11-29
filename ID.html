@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Junior Detective ID</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <style>{
+  background: repeating-linear-gradient( 45deg, #252525 0px, #252525 30px, #353535 30px, #353535 60px );
+  font-family: Arial;
+  text-align: center;
+  color: gold;
+  min-height: 100vh;
+}
+
+.form {
+  background-color: black;
+  padding: 20px;
+  max-width: 350px;
+  margin: auto;
+  border: 2px solid gold;
+}
+
+input {
+  padding: 8px;
+  width: 130px;
+  background-color: lightyellow;
+  border: 2px solid orange;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  max-width: 450px;
+  margin: 30px auto;
+  background: linear-gradient(gold, orange);
+  border: 5px solid black;
+  border-radius: 15px;
+  color: black;
+  box-shadow: 0 0 15px gold;
+}
+
+.photo {
+  padding: 15px;
+}
+
+.photo img {
+  border: 3px solid black;
+  border-radius: 10px;
+}
+
+.information {
+  text-align: left;
+  padding: 15px;
+}
+
+h4 {
+  background-color: darkgreen;
+  color: white;
+  padding: 8px;
+}
+</style>
+    <h1>Junior Detective Agency</h1>
+    <div class="form">
+      <label>Detective Name:</label>
+      <input id="detectiveName" value="Alex">
+      <br>
+      <br>
+      <label>Special Skill:</label>
+      <input id="skill" value="Finding Clues">
+      <br>
+      <br>
+      <label>Agent Number:</label>
+      <input id="agentNumber" value="007">
+    </div>
+    <div class="badge">
+      <div class="photo">
+        <img id="detective" src="profile.png" width="120">
+      </div>
+      <div class="information">
+        <h3>OFFICIAL DETECTIVE ID</h3>
+        <h2 id="name">Name</h2>
+        <p id="power">Special Skill</p>
+        <p id="number">Agent Number</p>
+        <h4 id="status">Status</h4>
+        // Read values from input fields
+let name = document.getElementById("detectiveName").value;
+let skill = document.getElementById("skill").value;
+let number = document.getElementById("agentNumber").value;
+
+// Display details on the identity card
+document.getElementById("name").textContent = name;
+document.getElementById("power").textContent = "Skill: " + skill;
+document.getElementById("number").textContent = "Agent: " + number;
+
+// Update the detective status
+document.getElementById("status").textContent = "Mission Ready";
+
+// Change the profile image
+document.getElementById("detective").src = "detective.png";
+
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
