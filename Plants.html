@@ -1,0 +1,36 @@
+<!DOCTYPE html> 
+<html>
+    <head>
+        <title>Plant nursery</title>
+    </head>
+    <body>
+        <h1>Plant nursery</h1>
+        <p>Welcome to our plant nursery!</p>
+        <input id="plantName" type="text" value="Sunny" oninput="renamePlant()">
+<select id="plantType" onchange="resetPlant()">
+  <option value="sunflower">Sunflower</option>
+  …
+</select>
+<img id="plant" src='seed.png' width="180">
+<h2 id="name">Sunny</h2>
+<h3>Water Level: <span id="water">0</span> / 3</h3>
+function renamePlant() {
+  let plantName = document.getElementById("plantName").value;
+  document.getElementById("name").textContent = plantName;
+}
+
+let waterCount = 0;
+function waterPlant() {
+  if (waterCount < 3) {
+    waterCount += 1;
+  }
+  document.getElementById("water").textContent = waterCount;
+  if (waterCount === 3) {
+    let flower = document.getElementById("plantType").value;
+    document.getElementById("plant").src = flower + ".png";
+  }
+  // add the level 1 and 2 pictures and messages too
+}
+
+    </body>
+</html>
